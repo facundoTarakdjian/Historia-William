@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Tokens de color (ESPECIFICACION.md § 6) ──────────────────────────────── */
+:root {
+  --casco:        #0B2540;
+  --panel:        #0D2D4A;
+  --cancha:       #0A2038;
+  --panel-alt:    #123454;
+  --hueso:        #EDE9E1;
+  --acero:        #8C99A6;
+  --bronce:       #B08D57;
+  --bronce-claro: #C9A46A;
+  --bandera:      #E8544E;
+  --linea:        rgba(237, 233, 225, 0.10);
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--casco);
+  color: var(--hueso);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Focus visible global ──────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--bronce-claro);
+  outline-offset: 2px;
+}
+
+/* ─── Scrollbar minimalista ─────────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(176, 141, 87, 0.3);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(176, 141, 87, 0.55);
+}
+
+/* ─── Tabular nums para datos ───────────────────────────────────────────────── */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── prefers-reduced-motion global ────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

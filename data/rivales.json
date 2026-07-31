@@ -1,0 +1,57 @@
+{
+  "torneo": "Top 14 URBA 2013",
+  "campeon": "C.U.B.A.",
+  "finalReal": "C.U.B.A. 11 - 9 Hindú",
+  "nuestroEquipo": {
+    "id": "liceo-naval",
+    "nombre": "Liceo Naval",
+    "apodo": "William",
+    "posicionReal2013": 13,
+    "recordReal2013": { "pj": 13, "pg": 3, "pe": 0, "pp": 10, "puntosFavor": 211, "puntosContra": 353, "puntosTabla": 14 }
+  },
+  "notaRatings": "Los ratings salen de la tabla real 2013 (puntos + diferencia de tantos), escalados al mismo rango que los jugadores (65-99). Es la única perilla de dificultad del juego: subilos si el torneo queda fácil.",
+  "rivales": [
+    { "id": "hindu",    "nombre": "Hindú",                "corto": "HIN", "rating": 90, "posReal": 1,  "puntosReal": 53, "dif": 200,  "colores": ["#7B1E2B", "#F4F4F0"], "cancha": "Don Torcuato" },
+    { "id": "cuba",     "nombre": "C.U.B.A.",             "corto": "CUB", "rating": 89, "posReal": 2,  "puntosReal": 50, "dif": 187,  "colores": ["#1B3A6B", "#C8102E"], "cancha": "Villa de Mayo" },
+    { "id": "newman",   "nombre": "Newman",               "corto": "NEW", "rating": 88, "posReal": 3,  "puntosReal": 48, "dif": 161,  "colores": ["#0F2A4A", "#E8B923"], "cancha": "Benavídez" },
+    { "id": "casi",     "nombre": "C.A.S.I.",             "corto": "CAS", "rating": 86, "posReal": 4,  "puntosReal": 43, "dif": 124,  "colores": ["#1E1E1E", "#C8102E"], "cancha": "San Isidro" },
+    { "id": "sic",      "nombre": "S.I.C.",               "corto": "SIC", "rating": 85, "posReal": 5,  "puntosReal": 40, "dif": 69,   "colores": ["#0B4C8C", "#F4F4F0"], "cancha": "Boulogne" },
+    { "id": "belgrano", "nombre": "Belgrano Athletic",    "corto": "BEL", "rating": 83, "posReal": 6,  "puntosReal": 36, "dif": 92,   "colores": ["#123A2E", "#E8B923"], "cancha": "Belgrano" },
+    { "id": "alumni",   "nombre": "Alumni",               "corto": "ALU", "rating": 82, "posReal": 7,  "puntosReal": 35, "dif": 103,  "colores": ["#8B1A2B", "#1B1B1B"], "cancha": "Tortuguitas" },
+    { "id": "rosario",  "nombre": "Atlético del Rosario", "corto": "ADR", "rating": 78, "posReal": 8,  "puntosReal": 26, "dif": -56,  "colores": ["#1B3A6B", "#F4F4F0"], "cancha": "Plaza Jewell" },
+    { "id": "regatas",  "nombre": "Regatas Bella Vista",  "corto": "REG", "rating": 77, "posReal": 9,  "puntosReal": 24, "dif": -45,  "colores": ["#0E5A3C", "#F4F4F0"], "cancha": "Bella Vista" },
+    { "id": "lomas",    "nombre": "Lomas Athletic",       "corto": "LOM", "rating": 75, "posReal": 10, "puntosReal": 19, "dif": -96,  "colores": ["#1B1B1B", "#C8102E"], "cancha": "Lomas de Zamora" },
+    { "id": "laplata",  "nombre": "La Plata R.C.",        "corto": "LPL", "rating": 74, "posReal": 11, "puntosReal": 18, "dif": -50,  "colores": ["#0B4C8C", "#E8B923"], "cancha": "Gonnet" },
+    { "id": "sanluis",  "nombre": "San Luis",             "corto": "SLU", "rating": 74, "posReal": 12, "puntosReal": 18, "dif": -83,  "colores": ["#7B1E2B", "#1B3A6B"], "cancha": "City Bell" },
+    { "id": "mbelgrano","nombre": "Manuel Belgrano",      "corto": "MBE", "rating": 66, "posReal": 14, "puntosReal": 2,  "dif": -465, "colores": ["#0E5A3C", "#F4F4F0"], "cancha": "Ing. Maschwitz" }
+  ],
+  "fixture": {
+    "nota": "Orden de fechas propuesto. La única fecha confirmada del torneo real es la 13 (Lomas 32 - 17 Liceo Naval, de visitante). El resto es plausible y se puede reordenar sin afectar la lógica.",
+    "fechas": [
+      { "fecha": 1,  "rival": "mbelgrano", "condicion": "local" },
+      { "fecha": 2,  "rival": "cuba",      "condicion": "visitante" },
+      { "fecha": 3,  "rival": "laplata",   "condicion": "local" },
+      { "fecha": 4,  "rival": "casi",      "condicion": "visitante" },
+      { "fecha": 5,  "rival": "regatas",   "condicion": "local" },
+      { "fecha": 6,  "rival": "hindu",     "condicion": "visitante" },
+      { "fecha": 7,  "rival": "sanluis",   "condicion": "local" },
+      { "fecha": 8,  "rival": "alumni",    "condicion": "visitante" },
+      { "fecha": 9,  "rival": "rosario",   "condicion": "local" },
+      { "fecha": 10, "rival": "sic",       "condicion": "visitante" },
+      { "fecha": 11, "rival": "belgrano",  "condicion": "local" },
+      { "fecha": 12, "rival": "newman",    "condicion": "visitante" },
+      { "fecha": 13, "rival": "lomas",     "condicion": "visitante" }
+    ]
+  },
+  "playoffs": {
+    "formato": "Los 4 primeros de la fase regular van a semifinales (1 vs 4, 2 vs 3). Los ganadores juegan la final.",
+    "notaFormatoReal": "El torneo real tenía cuartos entre el 3° y el 6°. Se simplificó a top 4 directo."
+  },
+  "puntuacion": {
+    "victoria": 4,
+    "empate": 2,
+    "derrota": 0,
+    "bonusOfensivo": { "puntos": 1, "condicion": "4 o más tries" },
+    "bonusDefensivo": { "puntos": 1, "condicion": "derrota por 7 o menos", "activo": false, "nota": "En URBA 2013 no existía el bonus defensivo. Dejarlo apagado para ser fiel." }
+  }
+}
